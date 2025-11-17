@@ -1,0 +1,10 @@
+# Tomcat user configuration for role-based security
+# Format: username=password,role1,role2,...
+
+# User with 'tomcat' role - can access the application
+tomcat=tomcat,tomcat
+admin=admin,tomcat,admin
+
+# User without 'tomcat' role - cannot access protected resources
+guest=guest,guest
+user1=password1,user

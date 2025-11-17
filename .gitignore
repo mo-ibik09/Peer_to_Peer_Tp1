@@ -1,0 +1,46 @@
+# .gitignore for Java EE Web Application
+
+# Compiled class files
+*.class
+WebContent/WEB-INF/classes/
+
+# Log files
+*.log
+
+# Tomcat directories
+tomcat.*/
+work/
+
+# IDE specific files
+.project
+.classpath
+.settings/
+.vscode/
+.idea/
+*.iml
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Build directories
+target/
+build/
+dist/
+
+# Package Files
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Keep lib folder but ignore all JARs except MySQL (you may want to document dependencies)
+lib/*.jar
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
